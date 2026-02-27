@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLEAM | Professional Car Care at Your Doorstep</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        
+        /* Custom minimalist scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #e4e4e7; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4d4d8; }
+        
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Subtle grid pattern */
+        .bg-grid-pattern {
+            background-size: 20px 20px;
+            background-image: linear-gradient(to right, #f4f4f5 1px, transparent 1px), linear-gradient(to bottom, #f4f4f5 1px, transparent 1px);
+        }
+
+        /* Dark Grid pattern */
+        .bg-grid-pattern-dark {
+            background-size: 20px 20px;
+            background-image: linear-gradient(to right, rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.05) 1px, transparent 1px);
+        }
+        
+        /* Accordion transition */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-900 antialiased selection:bg-zinc-900 selection:text-zinc-50 flex flex-col min-h-screen">
+
+    <!-- Section 1 — Sticky Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-zinc-200/80 transition-all">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Logo -->
+            <a href="#" class="text-xl font-semibold tracking-tighter text-zinc-900 flex items-center gap-1">
+                GLEAM
+            </a>
+            
+            <!-- Desktop Links -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#how-it-works" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition-colors">How It Works</a>
+                <a href="#services" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition-colors">Services</a>
+                <a href="#plans" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition-colors">Plans</a>
+                <a href="#areas" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition-colors">Areas</a>
+                <a href="#partners" class="text-sm font-medium text-zinc-500 hover:text-zinc-900 transition-colors">For Partners</a>
+            </div>
+
+            <!-- Actions -->
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#" class="text-sm font-medium bg-zinc-900 text-white px-5 py-2 rounded-full hover:bg-zinc-800 transition-all shadow-sm flex items-center gap-1">
+                    Book Now <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden text-zinc-900 p-2 -mr-2">
+                <iconify-icon icon="solar:hamburger-menu-linear" style="stroke-width: 1.5;" class="text-2xl"></iconify-icon>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-16">
+        
+        <!-- Section 2 — Hero -->
+        <section class="relative bg-zinc-950 text-white pt-24 pb-32 overflow-hidden flex items-center min-h-[85vh]">
+            <!-- Cinematic Background -->
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&q=80&w=2000" alt="Water beads on dark car hood" class="w-full h-full object-cover opacity-30 mix-blend-overlay">
+                <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/80 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-zinc-950 via-zinc-950/60 to-transparent"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
+                <div class="max-w-3xl">
+                    <h1 class="text-5xl lg:text-7xl font-semibold tracking-tighter text-white leading-[1.05] mb-6">
+                        Your car. Your schedule.<br> Our experts.
+                    </h1>
+                    
+                    <p class="text-lg text-zinc-400 mb-12 leading-relaxed font-normal max-w-xl">
+                        Professional car detailing that comes to you — at home, at your condo, at work. Book a certified GLEAM pro in under 2 minutes. No driving. No waiting. Just results.
+                    </p>
+
+                    <!-- Interactive Element: Vehicle Selector -->
+                    <div class="bg-zinc-900/60 backdrop-blur-xl border border-white/10 rounded-2xl p-6 mb-8 max-w-2xl shadow-2xl">
+                        <div class="text-xs font-medium text-zinc-400 uppercase tracking-widest mb-4">Select your vehicle type</div>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <button class="px-4 py-2 rounded-lg border border-zinc-700 bg-zinc-800 text-sm font-medium text-white hover:border-zinc-500 transition-colors">Sedan</button>
+                            <button class="px-4 py-2 rounded-lg border border-white bg-white text-sm font-medium text-zinc-900 shadow-sm relative overflow-hidden group">
+                                SUV
+                                <span class="absolute top-1 right-1 w-1.5 h-1.5 bg-green-500 rounded-full animate-pulse"></span>
+                            </button>
+                            <button class="px-4 py-2 rounded-lg border border-zinc-700 bg-zinc-800 text-sm font-medium text-white hover:border-zinc-500 transition-colors">Pickup</button>
+                            <button class="px-4 py-2 rounded-lg border border-zinc-700 bg-zinc-800 text-sm font-medium text-white hover:border-zinc-500 transition-colors">Minivan</button>
+                            <button class="px-4 py-2 rounded-lg border border-zinc-700 bg-zinc-800 text-sm font-medium text-white hover:border-zinc-500 transition-colors hidden sm:block">Large SUV</button>
+                        </div>
+                        <div class="bg-zinc-950/50 rounded-xl p-4 flex items-center justify-between border border-white/5">
+                            <div class="text-sm font-medium text-zinc-300 flex items-center gap-2">
+                                <iconify-icon icon="solar:info-circle-linear" class="text-lg text-zinc-500"></iconify-icon>
+                                Full Detail for your SUV — starting at <span class="text-white font-semibold">$289</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#" class="inline-flex items-center justify-center gap-2 bg-white text-zinc-900 px-6 py-3.5 rounded-full font-medium text-sm hover:bg-zinc-100 transition-all">
+                            Book Your First GLEAM <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                        </a>
+                        <a href="#how-it-works" class="inline-flex items-center justify-center gap-2 bg-transparent text-white border border-zinc-700 px-6 py-3.5 rounded-full font-medium text-sm hover:bg-zinc-800 transition-all">
+                            See How It Works <iconify-icon icon="solar:arrow-down-linear" style="stroke-width: 1.5;"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3 — Trust Bar -->
+        <section class="bg-zinc-900 border-b border-zinc-800 py-4">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-2 text-xs font-medium text-zinc-400 uppercase tracking-widest text-center">
+                    <span class="flex items-center gap-2"><iconify-icon icon="solar:shield-check-linear" class="text-base"></iconify-icon> Insured & Certified</span>
+                    <span class="hidden sm:block text-zinc-700">•</span>
+                    <span class="flex items-center gap-2"><iconify-icon icon="solar:camera-linear" class="text-base"></iconify-icon> Photo Proof on Every Job</span>
+                    <span class="hidden sm:block text-zinc-700">•</span>
+                    <span class="flex items-center gap-2"><iconify-icon icon="solar:map-point-linear" class="text-base"></iconify-icon> Serving the GTA</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 — The Problem -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">The Old Way</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-4">Car care in Toronto is broken.</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8 mb-16">
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100">
+                        <div class="w-10 h-10 rounded-full bg-red-100 text-red-600 flex items-center justify-center mb-6">
+                            <iconify-icon icon="solar:gas-station-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-3">The Gas Station Wash</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Scratched paint, recycled water, 20-minute drive for a mediocre result. Your car deserves better.</p>
+                    </div>
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100">
+                        <div class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center mb-6">
+                            <iconify-icon icon="solar:ghost-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-3">The Random Detailer</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Found on Kijiji. No insurance. No photos. No proof. You're gambling with your paint.</p>
+                    </div>
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center mb-6">
+                            <iconify-icon icon="solar:droplets-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-3">The "I'll Do It Myself"</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">3 hours of your Saturday gone. You still missed the door jambs. And the salt is eating your undercarriage.</p>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <p class="text-lg font-medium text-zinc-900 inline-flex items-center gap-2">
+                        There's a better way. It starts with a tap. <iconify-icon icon="solar:mouse-circle-linear" class="text-xl text-zinc-400"></iconify-icon>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5 — How It Works -->
+        <section id="how-it-works" class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">How It Works</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900">From booking to brilliance — in 3 steps.</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-12 relative">
+                    <div class="hidden md:block absolute top-8 left-[15%] right-[15%] h-px bg-zinc-200"></div>
+
+                    <!-- Step 1 -->
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="w-16 h-16 rounded-full bg-white border border-zinc-200 shadow-sm flex items-center justify-center mb-6 text-zinc-900 text-xl font-semibold relative z-10">01</div>
+                        <h3 class="text-xl font-semibold tracking-tight text-zinc-900 mb-3">Pick your service</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal mb-8 flex-grow">Choose from Express Shine to Full Detail. Select your vehicle type — pricing adjusts instantly. Add extras like ceramic coating or salt flush.</p>
+                        <!-- Visual Mockup -->
+                        <div class="bg-white rounded-xl border border-zinc-200 p-4 shadow-sm w-full">
+                            <div class="flex justify-between items-center mb-3 border-b border-zinc-100 pb-3">
+                                <div class="font-medium text-sm text-zinc-900">Express Shine</div>
+                                <div class="font-semibold text-sm text-zinc-900">$69</div>
+                            </div>
+                            <div class="w-3/4 h-2 bg-zinc-100 rounded-full mb-2"></div>
+                            <div class="w-1/2 h-2 bg-zinc-100 rounded-full"></div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="w-16 h-16 rounded-full bg-zinc-900 text-white shadow-md flex items-center justify-center mb-6 text-xl font-semibold ring-4 ring-zinc-50 relative z-10">02</div>
+                        <h3 class="text-xl font-semibold tracking-tight text-zinc-900 mb-3">We come to you</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal mb-8 flex-grow">A certified GLEAM pro arrives at your location — driveway, underground parking, office lot. Fully equipped. Fully insured. Right on time.</p>
+                        <!-- Visual Mockup -->
+                        <div class="bg-zinc-200 rounded-xl overflow-hidden h-24 relative w-full border border-zinc-200/50">
+                            <div class="absolute inset-0 bg-grid-pattern opacity-50"></div>
+                            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-zinc-900 rounded-full border-2 border-white flex items-center justify-center shadow-lg z-10">
+                                <iconify-icon icon="solar:map-point-bold" class="text-white text-sm"></iconify-icon>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative z-10 flex flex-col h-full">
+                        <div class="w-16 h-16 rounded-full bg-white border border-zinc-200 shadow-sm flex items-center justify-center mb-6 text-zinc-900 text-xl font-semibold relative z-10">03</div>
+                        <h3 class="text-xl font-semibold tracking-tight text-zinc-900 mb-3">See the proof</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal mb-8 flex-grow">5 before photos. 5 after photos. Every angle documented. Delivered to your phone the moment we're done. That's the GLEAM standard.</p>
+                        <!-- Visual Mockup -->
+                        <div class="flex gap-2 w-full">
+                            <div class="flex-1 bg-zinc-100 rounded-lg aspect-[3/4] border border-zinc-200 flex flex-col items-center justify-center text-zinc-400 text-xs font-medium">
+                                <iconify-icon icon="solar:camera-linear" class="text-xl mb-1"></iconify-icon> Before
+                            </div>
+                            <div class="flex-1 bg-zinc-800 rounded-lg aspect-[3/4] border border-zinc-900 flex flex-col items-center justify-center text-white text-xs font-medium">
+                                <iconify-icon icon="solar:stars-linear" class="text-xl mb-1"></iconify-icon> After
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center">
+                    <a href="#" class="inline-flex items-center justify-center gap-2 bg-zinc-900 text-white px-6 py-3.5 rounded-full font-medium text-sm hover:bg-zinc-800 transition-all shadow-sm">
+                        Book Now — It Takes 2 Minutes <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6 — Services Menu -->
+        <section id="services" class="py-24 bg-white border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="max-w-2xl mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Our Services</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-4">Every level of clean, one platform.</h2>
+                    <p class="text-zinc-500 font-medium">From a quick exterior refresh to a full restoration — choose the service that fits your car and your life. All prices are vehicle-type-specific.</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-6 mb-12">
+                    
+                    <!-- Express Shine -->
+                    <div class="group bg-zinc-50 rounded-2xl p-8 border border-zinc-200 hover:border-zinc-300 transition-colors flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-zinc-900 mb-1">Express Shine</h3>
+                                <p class="text-sm font-medium text-zinc-500">45 min · from $69</p>
+                            </div>
+                            <div class="w-10 h-10 rounded-full bg-white border border-zinc-200 flex items-center justify-center text-zinc-400 group-hover:bg-zinc-900 group-hover:text-white transition-colors">
+                                <iconify-icon icon="solar:sparkles-linear" class="text-lg"></iconify-icon>
+                            </div>
+                        </div>
+                        <p class="text-sm text-zinc-600 mb-8 flex-grow">Exterior rinseless wash, glass, tires, interior vacuum. Perfect for your weekly reset.</p>
+                        <a href="#" class="text-sm font-semibold text-zinc-900 flex items-center gap-1 hover:gap-2 transition-all">
+                            Book Express Shine <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                        </a>
+                    </div>
+
+                    <!-- Interior Refresh -->
+                    <div class="group bg-zinc-50 rounded-2xl p-8 border border-zinc-200 hover:border-zinc-300 transition-colors flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <h3 class="text-xl font-semibold text-zinc-900 mb-1">Interior Refresh</h3>
+                                <p class="text-sm font-medium text-zinc-500">75 min · from $119</p>
+                            </div>
+                            <div class="w-10 h-10 rounded-full bg-white border border-zinc-200 flex items-center justify-center text-zinc-400 group-hover:bg-zinc-900 group-hover:text-white transition-colors">
+                                <iconify-icon icon="solar:armchair-linear" class="text-lg"></iconify-icon>
+                            </div>
+                        </div>
+                        <p class="text-sm text-zinc-600 mb-8 flex-grow">Full interior vacuum, dashboard wipe, console clean, door pockets, interior glass. Your cabin, like new.</p>
+                        <a href="#" class="text-sm font-semibold text-zinc-900 flex items-center gap-1 hover:gap-2 transition-all">
+                            Book Interior Refresh <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                        </a>
+                    </div>
+
+                    <!-- Full Detail (Most Popular) -->
+                    <div class="group lg:col-span-2 bg-zinc-900 rounded-2xl p-8 border border-zinc-800 text-white flex flex-col md:flex-row gap-8 items-start md:items-center relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-zinc-800 rounded-full mix-blend-screen filter blur-3xl opacity-50 translate-x-1/2 -translate-y-1/2"></div>
+                        <div class="flex-grow relative z-10">
+                            <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 border border-white/20 text-xs font-semibold uppercase tracking-wider mb-4 text-white">
+                                <iconify-icon icon="solar:star-bold" class="text-yellow-400"></iconify-icon> Most Popular
+                            </div>
+                            <h3 class="text-2xl font-semibold mb-1">Full Detail</h3>
+                            <p class="text-sm font-medium text-zinc-400 mb-4">3.5 hrs · from $229</p>
+                            <p class="text-sm text-zinc-300 max-w-lg">Express Shine + Interior Refresh + wheel faces + trim dressing. The complete package — inside and out.</p>
+                        </div>
+                        <div class="relative z-10 flex-shrink-0">
+                            <a href="#" class="inline-flex items-center justify-center gap-2 bg-white text-zinc-900 px-6 py-3 rounded-full font-medium text-sm hover:bg-zinc-100 transition-all">
+                                Book Full Detail <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Deep Restoration -->
+                    <div class="group bg-zinc-50 rounded-2xl p-8 border border-zinc-200 hover:border-zinc-300 transition-colors flex flex-col">
+                        <h3 class="text-xl font-semibold text-zinc-900 mb-1">Deep Restoration</h3>
+                        <p class="text-sm font-medium text-zinc-500 mb-4">5 hrs · from $369</p>
+                        <p class="text-sm text-zinc-600 mb-8 flex-grow">Full Detail + shampoo seats & carpet + odor treatment + clay bar. Bringing neglected cars back to life.</p>
+                        <a href="#" class="text-sm font-semibold text-zinc-900 flex items-center gap-1 hover:gap-2 transition-all">
+                            Book Deep Restoration <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                        </a>
+                    </div>
+
+                    <!-- Protection Package -->
+                    <div class="group bg-zinc-50 rounded-2xl p-8 border border-zinc-200 hover:border-zinc-300 transition-colors flex flex-col">
+                        <h3 class="text-xl font-semibold text-zinc-900 mb-1">Protection Package</h3>
+                        <p class="text-sm font-medium text-zinc-500 mb-4">4.5 hrs · from $429</p>
+                        <p class="text-sm text-zinc-600 mb-8 flex-grow">Full Detail + paint sealant/wax + glass treatment + tire coating. Long-term protection for your investment.</p>
+                        <a href="#" class="text-sm font-semibold text-zinc-900 flex items-center gap-1 hover:gap-2 transition-all">
+                            Book Protection <iconify-icon icon="solar:arrow-right-linear"></iconify-icon>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Add-Ons -->
+                <div class="border-t border-zinc-100 pt-8">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Available Add-Ons</div>
+                    <div class="flex overflow-x-auto hide-scrollbar gap-3 pb-4">
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Ceramic Coating</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Paint Correction</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Ozone Treatment</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Pet Hair Removal</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Salt Underbody Flush</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Headlight Restoration</div>
+                        <div class="flex-shrink-0 px-4 py-2 rounded-full border border-zinc-200 bg-white text-sm font-medium text-zinc-700 whitespace-nowrap">Engine Bay Clean</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7 — Vehicle-Type Pricing -->
+        <section class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Transparent Pricing</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-4">Your car type. Your price. No surprises.</h2>
+                    <p class="text-zinc-500 font-medium">Pricing is based on your vehicle size — because an SUV takes more work than a sedan. Select your vehicle to see exact prices.</p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-zinc-200 overflow-hidden shadow-sm max-w-4xl mx-auto">
+                    <!-- Tabs -->
+                    <div class="flex overflow-x-auto hide-scrollbar border-b border-zinc-200 bg-zinc-50/50">
+                        <button class="flex-1 py-4 px-6 text-sm font-semibold text-zinc-900 border-b-2 border-zinc-900 whitespace-nowrap">Sedan</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Coupe</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap">SUV</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Crossover</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Minivan</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap">Pickup</button>
+                        <button class="flex-1 py-4 px-6 text-sm font-medium text-zinc-500 hover:text-zinc-900 whitespace-nowrap hidden sm:block">Large SUV</button>
+                    </div>
+
+                    <!-- Table (Showing Sedan as active state) -->
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-zinc-50/80 border-b border-zinc-200 text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                                    <th class="p-6 font-medium">Service</th>
+                                    <th class="p-6 font-medium">Sedan</th>
+                                    <th class="p-6 font-medium">SUV</th>
+                                    <th class="p-6 font-medium">Pickup</th>
+                                    <th class="p-6 font-medium">Large SUV</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 text-sm">
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-medium text-zinc-900">Express Shine</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$69</td>
+                                    <td class="p-6 text-zinc-500">$89</td>
+                                    <td class="p-6 text-zinc-500">$85</td>
+                                    <td class="p-6 text-zinc-500">$99</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-medium text-zinc-900">Interior Refresh</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$119</td>
+                                    <td class="p-6 text-zinc-500">$149</td>
+                                    <td class="p-6 text-zinc-500">$139</td>
+                                    <td class="p-6 text-zinc-500">$169</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors bg-blue-50/20">
+                                    <td class="p-6 font-semibold text-zinc-900 flex items-center gap-2">Full Detail <span class="bg-zinc-900 text-white text-[10px] px-1.5 py-0.5 rounded uppercase tracking-wider">Pop</span></td>
+                                    <td class="p-6 font-semibold text-zinc-900">$229</td>
+                                    <td class="p-6 text-zinc-500">$289</td>
+                                    <td class="p-6 text-zinc-500">$279</td>
+                                    <td class="p-6 text-zinc-500">$319</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-medium text-zinc-900">Deep Restoration</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$369</td>
+                                    <td class="p-6 text-zinc-500">$459</td>
+                                    <td class="p-6 text-zinc-500">$449</td>
+                                    <td class="p-6 text-zinc-500">$519</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-medium text-zinc-900">Protection Package</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$429</td>
+                                    <td class="p-6 text-zinc-500">$539</td>
+                                    <td class="p-6 text-zinc-500">$519</td>
+                                    <td class="p-6 text-zinc-500">$599</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p class="text-xs text-zinc-400 text-center mt-6">All prices in CAD. HST (13%) added at checkout. No hidden fees, ever.</p>
+            </div>
+        </section>
+
+        <!-- Section 8 — Why GLEAM -->
+        <section class="py-24 bg-white border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">The GLEAM Difference</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 max-w-2xl">This isn't a car wash. It's car care, reimagined.</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:camera-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">Photo Proof on Every Job</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">5 before. 5 after. Every angle documented. You'll see exactly what was done — and so will we. It's how we hold ourselves accountable.</p>
+                    </div>
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:shield-check-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">Certified & Insured Pros</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Every GLEAM provider is vetted, trained, insured, and rated. They pass our quality rubric before touching a single car.</p>
+                    </div>
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:map-point-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">We Come to You</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Driveway, condo underground, office parking lot — we show up where your car is. Waterless methods for indoor spaces. Zero hassle.</p>
+                    </div>
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:clock-circle-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">Real-Time Status</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Know exactly when your pro is on the way, when they arrive, and when they're done. Like tracking your Uber — but for your car's glow-up.</p>
+                    </div>
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:card-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">Subscribe & Save</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Monthly plans from $59/mo. Your car stays clean without you lifting a finger. Skip or cancel anytime — no contracts.</p>
+                    </div>
+                    <div>
+                        <div class="w-10 h-10 rounded-full bg-zinc-100 flex items-center justify-center text-zinc-900 mb-4 border border-zinc-200">
+                            <iconify-icon icon="solar:star-linear" class="text-lg"></iconify-icon>
+                        </div>
+                        <h3 class="font-semibold text-zinc-900 mb-2">Satisfaction Guaranteed</h3>
+                        <p class="text-sm text-zinc-500 leading-relaxed font-normal">Not happy? We'll redo it. Every job is tracked, photographed, and backed by our quality guarantee.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9 — Subscription Plans -->
+        <section id="plans" class="py-24 bg-zinc-950 text-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <div class="text-xs font-medium text-zinc-400 uppercase tracking-widest mb-4">Monthly Plans</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white mb-4">Stop booking one-offs. Start subscribing to clean.</h2>
+                    <p class="text-zinc-400 font-medium">Pick a plan that fits your life. Your GLEAM pro comes on schedule, every month. No rollover, no contracts — cancel anytime with 30 days notice.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                    <!-- Go -->
+                    <div class="bg-zinc-900 rounded-2xl p-8 border border-zinc-800 flex flex-col">
+                        <h3 class="text-lg font-medium text-white mb-2">GLEAM Go</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-3xl font-semibold tracking-tight">$59</span>
+                            <span class="text-sm text-zinc-500">/mo</span>
+                        </div>
+                        <div class="flex-grow space-y-4 mb-8">
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                2× Express Shine per month
+                            </div>
+                            <div class="text-xs text-zinc-500 mt-4 border-t border-zinc-800 pt-4">
+                                Perfect for: Commuters, ride-share drivers
+                            </div>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-zinc-800 text-white border border-zinc-700 py-3 rounded-lg font-medium text-sm hover:bg-zinc-700 transition-colors">Choose Go</a>
+                    </div>
+
+                    <!-- Plus (Most Popular) -->
+                    <div class="bg-zinc-800 rounded-2xl p-8 border border-zinc-600 shadow-2xl relative flex flex-col transform lg:-translate-y-4">
+                        <div class="absolute top-0 inset-x-0 flex justify-center -translate-y-1/2">
+                            <span class="bg-white text-zinc-900 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full shadow-sm">Most Popular</span>
+                        </div>
+                        <h3 class="text-lg font-medium text-white mb-2 mt-2">GLEAM Plus</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-4xl font-semibold tracking-tight">$109</span>
+                            <span class="text-sm text-zinc-400">/mo</span>
+                        </div>
+                        <div class="flex-grow space-y-4 mb-8">
+                            <div class="flex gap-3 text-sm text-zinc-200">
+                                <iconify-icon icon="solar:check-circle-bold" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                1× Interior Refresh per month
+                            </div>
+                            <div class="flex gap-3 text-sm text-zinc-200">
+                                <iconify-icon icon="solar:check-circle-bold" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                1× Express Shine per month
+                            </div>
+                            <div class="text-xs text-zinc-400 mt-4 border-t border-zinc-700 pt-4">
+                                Perfect for: Professionals, condo residents
+                            </div>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-white text-zinc-900 py-3 rounded-lg font-semibold text-sm hover:bg-zinc-100 transition-colors shadow-sm">Choose Plus</a>
+                    </div>
+
+                    <!-- Full -->
+                    <div class="bg-zinc-900 rounded-2xl p-8 border border-zinc-800 flex flex-col">
+                        <h3 class="text-lg font-medium text-white mb-2">GLEAM Full</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-3xl font-semibold tracking-tight">$189</span>
+                            <span class="text-sm text-zinc-500">/mo</span>
+                        </div>
+                        <div class="flex-grow space-y-4 mb-8">
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                1× Full Detail per month
+                            </div>
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                1× Interior Refresh
+                            </div>
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                1× Express Shine
+                            </div>
+                            <div class="text-xs text-zinc-500 mt-4 border-t border-zinc-800 pt-4">
+                                Perfect for: Families, car enthusiasts
+                            </div>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-zinc-800 text-white border border-zinc-700 py-3 rounded-lg font-medium text-sm hover:bg-zinc-700 transition-colors">Choose Full</a>
+                    </div>
+
+                    <!-- Prime -->
+                    <div class="bg-zinc-900 rounded-2xl p-8 border border-zinc-800 flex flex-col">
+                        <h3 class="text-lg font-medium text-white mb-2">GLEAM Prime</h3>
+                        <div class="flex items-baseline gap-1 mb-6">
+                            <span class="text-3xl font-semibold tracking-tight">$299</span>
+                            <span class="text-sm text-zinc-500">/mo</span>
+                        </div>
+                        <div class="flex-grow space-y-4 mb-8">
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:crown-star-linear" class="text-lg text-yellow-500 flex-shrink-0"></iconify-icon>
+                                Full care + quarterly Protection
+                            </div>
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                Priority scheduling
+                            </div>
+                            <div class="flex gap-3 text-sm text-zinc-300">
+                                <iconify-icon icon="solar:check-circle-linear" class="text-lg text-white flex-shrink-0"></iconify-icon>
+                                15% off all add-ons
+                            </div>
+                            <div class="text-xs text-zinc-500 mt-4 border-t border-zinc-800 pt-4">
+                                Perfect for: Luxury owners
+                            </div>
+                        </div>
+                        <a href="#" class="block w-full text-center bg-zinc-800 text-white border border-zinc-700 py-3 rounded-lg font-medium text-sm hover:bg-zinc-700 transition-colors">Choose Prime</a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-zinc-400 font-medium">
+                    <span class="flex items-center gap-2"><iconify-icon icon="solar:home-angle-linear" class="text-lg"></iconify-icon> Multi-vehicle discount: 20% off second vehicle.</span>
+                    <span class="hidden sm:block text-zinc-700">•</span>
+                    <span class="flex items-center gap-2"><iconify-icon icon="solar:gift-linear" class="text-lg"></iconify-icon> Gift subscriptions available.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 10 — Before / After Showcase -->
+        <section class="py-24 bg-white border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="mb-16 text-center max-w-2xl mx-auto">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">See The Results</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-6">Every job tells a story. Here's the proof.</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 mb-12">
+                    <!-- Slider Mockup 1 -->
+                    <div>
+                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-zinc-100 border border-zinc-200 mb-4 group cursor-ew-resize">
+                            <!-- Simulated Before Side -->
+                            <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=600" class="absolute inset-0 w-full h-full object-cover grayscale opacity-50" alt="Dirty car interior">
+                            <!-- Simulated After Side (Clipped half) -->
+                            <div class="absolute inset-y-0 right-0 w-1/2 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=600" class="absolute inset-y-0 right-0 w-[200%] max-w-none h-full object-cover" alt="Clean car interior" style="right: 0; transform: translateX(50%);">
+                            </div>
+                            <!-- Divider Line -->
+                            <div class="absolute top-0 bottom-0 left-1/2 w-0.5 bg-white shadow-[0_0_10px_rgba(0,0,0,0.5)] z-10 flex items-center justify-center -ml-px">
+                                <div class="w-8 h-8 bg-white rounded-full shadow-md border border-zinc-200 flex items-center justify-center text-zinc-900">
+                                    <iconify-icon icon="solar:arrow-left-right-linear"></iconify-icon>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="text-sm text-zinc-600 font-medium">"2 kids, 1 dog, 6 months of chaos — Full Detail on a 2023 Hyundai Palisade"</p>
+                    </div>
+
+                    <!-- Slider Mockup 2 -->
+                    <div>
+                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-zinc-100 border border-zinc-200 mb-4 group cursor-ew-resize">
+                            <div class="absolute inset-0 bg-zinc-300 flex items-center justify-center text-zinc-500 font-medium">Before</div>
+                            <div class="absolute inset-y-0 right-0 w-1/2 bg-zinc-800 overflow-hidden flex items-center justify-center text-zinc-300 font-medium border-l border-white shadow-[-5px_0_15px_rgba(0,0,0,0.1)]">
+                                After
+                            </div>
+                        </div>
+                        <p class="text-sm text-zinc-600 font-medium">"February in Toronto — Express Shine + Salt Flush on a 2022 Honda Civic"</p>
+                    </div>
+
+                    <!-- Slider Mockup 3 -->
+                    <div>
+                        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-zinc-100 border border-zinc-200 mb-4 group cursor-ew-resize">
+                             <div class="absolute inset-0 bg-zinc-300 flex items-center justify-center text-zinc-500 font-medium">Before</div>
+                            <div class="absolute inset-y-0 right-0 w-1/2 bg-zinc-800 overflow-hidden flex items-center justify-center text-zinc-300 font-medium border-l border-white shadow-[-5px_0_15px_rgba(0,0,0,0.1)]">
+                                After
+                            </div>
+                        </div>
+                        <p class="text-sm text-zinc-600 font-medium">"Deep Restoration on a 2021 BMW X5 — 18 months since last detail"</p>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <a href="#" class="inline-flex items-center gap-2 text-zinc-900 font-semibold text-sm hover:gap-3 transition-all">
+                        Book your transformation <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 11 — Condo Residents -->
+        <section class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Condo Living? We've got you.</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-6">Mobile detailing built for condo life. No hose. No rules violated.</h2>
+                    <p class="text-zinc-500 leading-relaxed font-normal mb-6">Live in a condo? You know the drill — no water access, no outdoor space, strict building rules. GLEAM was designed for exactly this.</p>
+                    <p class="text-zinc-500 leading-relaxed font-normal mb-8">We use waterless and rinseless methods for all underground and indoor jobs. We carry our own equipment. We bring insurance certificates if your building needs them. We'll even use your visitor parking spot. You don't have to figure out the logistics. We already have.</p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-3 text-sm font-medium text-zinc-700"><iconify-icon icon="solar:check-circle-bold" class="text-zinc-900 text-lg"></iconify-icon> Waterless methods for underground parking</li>
+                        <li class="flex items-center gap-3 text-sm font-medium text-zinc-700"><iconify-icon icon="solar:check-circle-bold" class="text-zinc-900 text-lg"></iconify-icon> Insurance certificate provided to your building</li>
+                        <li class="flex items-center gap-3 text-sm font-medium text-zinc-700"><iconify-icon icon="solar:check-circle-bold" class="text-zinc-900 text-lg"></iconify-icon> We handle visitor parking logistics</li>
+                    </ul>
+
+                    <a href="#" class="inline-flex items-center justify-center gap-2 bg-zinc-900 text-white px-6 py-3 rounded-full font-medium text-sm hover:bg-zinc-800 transition-all shadow-sm mb-6">
+                        Book Your Condo Detail
+                    </a>
+                    <p class="text-xs text-zinc-400">Currently serving condos in Etobicoke & Mississauga — including Absolute World, M City, Erin Square, and Sherway Gate area.</p>
+                </div>
+                <div class="relative">
+                    <div class="aspect-square bg-white rounded-[2.5rem] border border-zinc-200 shadow-xl overflow-hidden relative">
+                        <!-- Abstract illustration of a condo building/parking -->
+                        <div class="absolute inset-0 bg-zinc-100 flex items-end justify-center pb-8">
+                            <div class="w-3/4 h-3/4 bg-zinc-200 rounded-t-3xl border-t-8 border-x-8 border-zinc-300 relative flex flex-col justify-end">
+                                <div class="w-full h-1/3 bg-zinc-800 border-t-4 border-zinc-900 flex items-center justify-center text-zinc-500 text-xs tracking-widest uppercase">Underground</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 12 — Ride-Share Drivers -->
+        <section class="py-24 bg-white border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1 relative">
+                    <div class="aspect-square bg-zinc-50 rounded-[2.5rem] border border-zinc-200 shadow-inner overflow-hidden flex items-center justify-center p-12">
+                        <!-- UI Mockup of a 5-star rating -->
+                        <div class="bg-white p-6 rounded-2xl shadow-lg border border-zinc-100 w-full max-w-sm text-center">
+                            <div class="text-5xl font-semibold tracking-tighter text-zinc-900 mb-2">4.98</div>
+                            <div class="flex justify-center gap-1 text-yellow-400 text-2xl mb-4">
+                                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                                <iconify-icon icon="solar:star-bold"></iconify-icon>
+                            </div>
+                            <div class="text-sm font-medium text-zinc-500">Based on 1,402 rides</div>
+                            <div class="mt-4 pt-4 border-t border-zinc-100 text-xs text-zinc-600 flex items-center justify-center gap-2">
+                                <iconify-icon icon="solar:chat-round-check-linear" class="text-lg"></iconify-icon> "Immaculate car! Smells great."
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 md:order-2">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">For Uber & Lyft Drivers</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-6">Keep your rating high. We keep your car clean.</h2>
+                    <p class="text-zinc-500 leading-relaxed font-normal mb-6">Your car is your office. Passengers notice a clean car — and they rate you for it. GLEAM Go gives you 2 Express Shines per month for just $59. We come to you — parking lot, home, wherever's convenient.</p>
+                    <p class="text-zinc-500 leading-relaxed font-normal mb-8">No more wasting time at the car wash between rides. No more losing earnings to wait in line. Book a GLEAM and get back on the road.</p>
+                    
+                    <div class="bg-zinc-50 border border-zinc-200 rounded-xl p-4 mb-8 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-zinc-900 text-white flex items-center justify-center flex-shrink-0">
+                            <iconify-icon icon="solar:chart-line-up-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <div>
+                            <div class="text-sm font-semibold text-zinc-900">80,000+ licensed drivers in GTA.</div>
+                            <div class="text-xs text-zinc-500">The ones with 4.9★ ratings? Their cars are clean.</div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="inline-flex items-center justify-center gap-2 bg-zinc-900 text-white px-6 py-3 rounded-full font-medium text-sm hover:bg-zinc-800 transition-all shadow-sm mb-3">
+                        Get GLEAM Go — $59/mo <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                    <p class="text-xs font-semibold text-green-600">Intro offer: First month $49 for ride-share drivers</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 13 — Fleet & Business -->
+        <section class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center max-w-3xl mx-auto">
+                <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Fleet Solutions</div>
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-6">Keep your fleet spotless. We handle the rest.</h2>
+                <p class="text-zinc-500 leading-relaxed font-normal mb-12">Managing 3+ vehicles? GLEAM Fleet gives your team clean cars on a fixed schedule — with per-vehicle service reports, monthly invoicing, and a dedicated account contact. No chasing, no scheduling headaches.</p>
+                
+                <div class="bg-white rounded-2xl border border-zinc-200 overflow-hidden shadow-sm mb-10 text-left">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-zinc-50/80 border-b border-zinc-200 text-xs font-semibold uppercase tracking-wider text-zinc-500">
+                                    <th class="p-6 font-medium">Plan</th>
+                                    <th class="p-6 font-medium">Min. Vehicles</th>
+                                    <th class="p-6 font-medium">Price/Vehicle/Mo</th>
+                                    <th class="p-6 font-medium">Includes</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-zinc-100 text-sm">
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-semibold text-zinc-900">Fleet Basic</td>
+                                    <td class="p-6 text-zinc-500">3+</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$89</td>
+                                    <td class="p-6 text-zinc-500">2× Express Shine</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-semibold text-zinc-900">Fleet Plus</td>
+                                    <td class="p-6 text-zinc-500">5+</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$139</td>
+                                    <td class="p-6 text-zinc-500">2× Express + 1× Interior Refresh</td>
+                                </tr>
+                                <tr class="hover:bg-zinc-50/50 transition-colors">
+                                    <td class="p-6 font-semibold text-zinc-900">Fleet Pro</td>
+                                    <td class="p-6 text-zinc-500">10+</td>
+                                    <td class="p-6 font-semibold text-zinc-900">$189</td>
+                                    <td class="p-6 text-zinc-500">3× Express + 1× Full Detail</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center gap-4">
+                    <a href="#" class="inline-flex items-center justify-center gap-2 bg-white border border-zinc-300 text-zinc-900 px-6 py-3 rounded-full font-medium text-sm hover:bg-zinc-50 transition-all shadow-sm">
+                        Contact Us for Fleet Pricing
+                    </a>
+                    <p class="text-xs text-zinc-400">Monthly invoice (net-15). Fixed weekly schedule. Serving Etobicoke & Mississauga.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 14 — The GLEAM Guarantee -->
+        <section class="py-24 bg-zinc-900 text-white">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white mb-16 text-center">Our promise to you.</h2>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-zinc-800/50 border border-zinc-700 rounded-2xl p-8 backdrop-blur-sm">
+                        <div class="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-white mb-6 border border-zinc-600">
+                            <iconify-icon icon="solar:shield-check-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">100% Satisfaction</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed font-normal">Not happy with your detail? We'll send a pro back to make it right — no questions, no charge.</p>
+                    </div>
+                    <div class="bg-zinc-800/50 border border-zinc-700 rounded-2xl p-8 backdrop-blur-sm">
+                        <div class="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-white mb-6 border border-zinc-600">
+                            <iconify-icon icon="solar:clock-circle-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">On-Time, Every Time</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed font-normal">If your provider is late, you get a $15 credit. We respect your schedule because we know you're busy.</p>
+                    </div>
+                    <div class="bg-zinc-800/50 border border-zinc-700 rounded-2xl p-8 backdrop-blur-sm">
+                        <div class="w-12 h-12 rounded-full bg-zinc-800 flex items-center justify-center text-white mb-6 border border-zinc-600">
+                            <iconify-icon icon="solar:tag-price-linear" class="text-xl"></iconify-icon>
+                        </div>
+                        <h3 class="text-lg font-semibold mb-3">No Hidden Fees</h3>
+                        <p class="text-sm text-zinc-400 leading-relaxed font-normal">The price you see is the price you pay. Vehicle-type pricing, upfront. HST clearly shown. That's it.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 15 — Testimonials -->
+        <section class="py-24 bg-white border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="mb-16 text-center max-w-2xl mx-auto">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">What Our Customers Say</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-6">Don't take our word for it.</h2>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-6 mb-12">
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100 flex flex-col">
+                        <div class="flex gap-1 text-yellow-400 text-lg mb-4">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+                        </div>
+                        <p class="text-sm text-zinc-700 leading-relaxed font-medium mb-8 flex-grow">"I live in a condo with no water access. I thought I'd have to drive 20 minutes to a car wash forever. GLEAM showed up in my underground parking and made my car look brand new. The before/after photos were incredible."</p>
+                        <div class="text-xs font-semibold text-zinc-900">— Sarah M. <span class="text-zinc-500 font-normal">· 2023 Toyota RAV4 · Mississauga</span></div>
+                    </div>
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100 flex flex-col">
+                        <div class="flex gap-1 text-yellow-400 text-lg mb-4">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+                        </div>
+                        <p class="text-sm text-zinc-700 leading-relaxed font-medium mb-8 flex-grow">"I drive Uber full-time. GLEAM Go is the best $59 I spend each month. They come to my parking lot, I don't lose a single ride, and my rating went from 4.7 to 4.95."</p>
+                        <div class="text-xs font-semibold text-zinc-900">— Raj P. <span class="text-zinc-500 font-normal">· 2022 Honda Civic · Etobicoke</span></div>
+                    </div>
+                    <div class="bg-zinc-50 rounded-2xl p-8 border border-zinc-100 flex flex-col">
+                        <div class="flex gap-1 text-yellow-400 text-lg mb-4">
+                            <iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon><iconify-icon icon="solar:star-bold"></iconify-icon>
+                        </div>
+                        <p class="text-sm text-zinc-700 leading-relaxed font-medium mb-8 flex-grow">"The subscription is a game changer. I don't even think about it anymore — my car just stays clean. And the photos they send after every job give me so much confidence in the quality."</p>
+                        <div class="text-xs font-semibold text-zinc-900">— Michelle K. <span class="text-zinc-500 font-normal">· 2024 BMW X3 · Mississauga</span></div>
+                    </div>
+                </div>
+
+                <div class="flex justify-center">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-zinc-200 bg-white shadow-sm text-sm font-medium text-zinc-700">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="Google" class="w-4 h-4">
+                        4.9★ on Google · <span class="text-zinc-500">50+ reviews</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 16 — Service Areas Map -->
+        <section id="areas" class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Where We Serve</div>
+                        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900 mb-8">Currently serving the West GTA. Growing fast.</h2>
+                        
+                        <div class="mb-8">
+                            <h3 class="text-sm font-semibold text-zinc-900 mb-4 uppercase tracking-wider">Active Zones</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-sm text-zinc-600"><iconify-icon icon="solar:check-circle-bold" class="text-green-500 text-lg"></iconify-icon> Etobicoke <span class="text-zinc-400">(Sherway Gardens, Kingsway, Humber Valley)</span></li>
+                                <li class="flex items-center gap-3 text-sm text-zinc-600"><iconify-icon icon="solar:check-circle-bold" class="text-green-500 text-lg"></iconify-icon> Mississauga Central <span class="text-zinc-400">(City Centre, Hurontario, Erin Mills)</span></li>
+                                <li class="flex items-center gap-3 text-sm text-zinc-600"><iconify-icon icon="solar:check-circle-bold" class="text-green-500 text-lg"></iconify-icon> Mississauga East <span class="text-zinc-400">(Port Credit, Clarkson, Lakeview)</span></li>
+                            </ul>
+                        </div>
+
+                        <div class="mb-10">
+                            <h3 class="text-sm font-semibold text-zinc-900 mb-4 uppercase tracking-wider">Coming Soon</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-center gap-3 text-sm text-zinc-500"><iconify-icon icon="solar:hourglass-linear" class="text-zinc-400 text-lg"></iconify-icon> Brampton — Q2 2026</li>
+                                <li class="flex items-center gap-3 text-sm text-zinc-500"><iconify-icon icon="solar:hourglass-linear" class="text-zinc-400 text-lg"></iconify-icon> North York — Q3 2026</li>
+                                <li class="flex items-center gap-3 text-sm text-zinc-500"><iconify-icon icon="solar:hourglass-linear" class="text-zinc-400 text-lg"></iconify-icon> Scarborough — Q4 2026</li>
+                                <li class="flex items-center gap-3 text-sm text-zinc-500"><iconify-icon icon="solar:hourglass-linear" class="text-zinc-400 text-lg"></iconify-icon> Downtown Toronto — 2027</li>
+                            </ul>
+                        </div>
+
+                        <div class="flex items-center max-w-sm">
+                            <input type="text" placeholder="Postal Code" class="w-full bg-white border border-zinc-300 rounded-l-lg outline-none text-zinc-900 placeholder:text-zinc-400 text-sm py-3 px-4 focus:border-zinc-500">
+                            <button class="bg-zinc-900 text-white rounded-r-lg px-6 py-3 font-medium text-sm hover:bg-zinc-800 transition-colors whitespace-nowrap border border-zinc-900 border-l-0">
+                                Check Area
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Map Abstract Visual -->
+                    <div class="w-full aspect-square bg-zinc-900 rounded-[2.5rem] border-8 border-white shadow-2xl overflow-hidden relative p-8 flex items-center justify-center">
+                        <div class="absolute inset-0 bg-grid-pattern-dark opacity-30"></div>
+                        <!-- Abstract Map Shapes -->
+                        <div class="relative w-full h-full border border-zinc-700/50 rounded-2xl bg-zinc-800/50 backdrop-blur">
+                            <div class="absolute top-[40%] left-[30%] w-32 h-32 bg-green-500/20 rounded-full blur-2xl"></div>
+                            <div class="absolute top-[50%] left-[60%] w-40 h-40 bg-green-500/20 rounded-full blur-2xl"></div>
+                            
+                            <!-- Pins -->
+                            <div class="absolute top-[45%] left-[35%] flex flex-col items-center">
+                                <div class="bg-white text-zinc-900 text-[10px] font-bold px-2 py-0.5 rounded shadow mb-1">Mississauga</div>
+                                <div class="w-3 h-3 bg-white rounded-full shadow-[0_0_10px_rgba(255,255,255,0.8)]"></div>
+                            </div>
+                            <div class="absolute top-[55%] left-[65%] flex flex-col items-center">
+                                <div class="bg-white text-zinc-900 text-[10px] font-bold px-2 py-0.5 rounded shadow mb-1">Etobicoke</div>
+                                <div class="w-3 h-3 bg-white rounded-full shadow-[0_0_10px_rgba(255,255,255,0.8)]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 17 — For Providers -->
+        <section id="partners" class="py-24 bg-white border-t border-zinc-200/60">
+             <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="bg-zinc-900 rounded-3xl p-10 md:p-16 overflow-hidden relative flex flex-col lg:flex-row items-center justify-between gap-12 shadow-2xl">
+                    <!-- Abstract Background Elements -->
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-zinc-800 rounded-full mix-blend-screen filter blur-3xl opacity-50 translate-x-1/2 -translate-y-1/2"></div>
+                    <div class="absolute bottom-0 left-0 w-64 h-64 bg-zinc-800 rounded-full mix-blend-screen filter blur-3xl opacity-50 -translate-x-1/2 translate-y-1/2"></div>
+                    
+                    <div class="relative z-10 max-w-xl">
+                        <div class="text-xs font-medium text-zinc-400 uppercase tracking-widest mb-4">For Detailers</div>
+                        <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white mb-4">You focus on the craft. We handle everything else.</h2>
+                        <p class="text-zinc-400 font-normal leading-relaxed mb-8">
+                            Already a car detailer? GLEAM gives you what you've always wanted — pre-scheduled, pre-paid jobs from a stream of loyal customers. No cold calling. No chasing invoices. No marketing. Just show up, do great work, and get paid within 48 hours.
+                        </p>
+                        
+                        <ul class="grid sm:grid-cols-2 gap-y-4 gap-x-6 mb-10">
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:calendar-linear" class="text-lg text-white mt-0.5"></iconify-icon> Pre-scheduled, pre-paid jobs
+                            </li>
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:chart-square-linear" class="text-lg text-white mt-0.5"></iconify-icon> No marketing needed
+                            </li>
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:clock-circle-linear" class="text-lg text-white mt-0.5"></iconify-icon> Flexible schedule
+                            </li>
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:wallet-linear" class="text-lg text-white mt-0.5"></iconify-icon> Stripe payouts in 48 hrs
+                            </li>
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:shield-check-linear" class="text-lg text-white mt-0.5"></iconify-icon> Work under a trusted brand
+                            </li>
+                            <li class="flex items-start gap-2 text-sm text-zinc-300 font-medium">
+                                <iconify-icon icon="solar:users-group-two-rounded-linear" class="text-lg text-white mt-0.5"></iconify-icon> Keep your own clients
+                            </li>
+                        </ul>
+
+                        <a href="#" class="inline-flex items-center justify-center bg-white text-zinc-900 px-6 py-3.5 rounded-full font-medium text-sm hover:bg-zinc-100 transition-colors whitespace-nowrap shadow-sm">
+                            Apply to Become a GLEAM Partner <iconify-icon icon="solar:arrow-right-linear" class="ml-1"></iconify-icon>
+                        </a>
+                    </div>
+
+                    <div class="relative z-10 w-full max-w-sm lg:ml-auto">
+                        <div class="bg-zinc-800/50 backdrop-blur border border-zinc-700/50 rounded-2xl p-6 shadow-xl">
+                            <div class="flex items-center justify-between mb-6 border-b border-zinc-700/50 pb-4">
+                                <div class="text-zinc-400 font-medium text-sm">Weekly Payout</div>
+                                <div class="text-2xl font-semibold tracking-tight text-white">$1,485.00</div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between bg-zinc-900/50 rounded-lg p-3 border border-zinc-700/30">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 rounded-full bg-green-500/10 text-green-500 flex items-center justify-center">
+                                            <iconify-icon icon="solar:check-read-linear" style="stroke-width: 1.5;"></iconify-icon>
+                                        </div>
+                                        <div class="text-sm font-medium text-zinc-200">Full Detail (SUV)</div>
+                                    </div>
+                                    <div class="text-sm font-semibold text-white">+$231.20</div>
+                                </div>
+                                <div class="flex items-center justify-between bg-zinc-900/50 rounded-lg p-3 border border-zinc-700/30">
+                                    <div class="flex items-center gap-3">
+                                        <div class="w-8 h-8 rounded-full bg-green-500/10 text-green-500 flex items-center justify-center">
+                                            <iconify-icon icon="solar:check-read-linear" style="stroke-width: 1.5;"></iconify-icon>
+                                        </div>
+                                        <div class="text-sm font-medium text-zinc-200">Express (Sedan)</div>
+                                    </div>
+                                    <div class="text-sm font-semibold text-white">+$55.20</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 18 — FAQ -->
+        <section class="py-24 bg-zinc-50 border-t border-zinc-200/60">
+            <div class="max-w-3xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <div class="text-xs font-medium text-zinc-500 uppercase tracking-widest mb-4">Frequently Asked</div>
+                    <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-zinc-900">Got questions? We've got answers.</h2>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- FAQ Item -->
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>How does GLEAM work?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            You book a service through our website. A certified GLEAM provider is assigned to your job, drives to your location, and details your car. They upload before and after photos so you can see exactly what was done. You pay online — no cash, no hassle.
+                        </div>
+                    </details>
+                    
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>What areas do you serve?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            We currently serve Etobicoke and Mississauga (West GTA). We're expanding to Brampton, North York, and Scarborough in 2026.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>Can you service my car in underground condo parking?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Yes — it's one of our specialties. We use waterless and rinseless methods that don't require hose access or outdoor space. We'll bring insurance certificates if your building requires them.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>How is pricing determined?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Pricing is based on your vehicle type (sedan, SUV, pickup, etc.) and the service you choose. Larger vehicles cost more because they require more time and materials. All prices are shown upfront before you book.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>What are the subscription plans?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            We offer 4 monthly plans from $59 to $299/month. Each includes a set number of services per month. Services don't roll over. You can skip, pause, or cancel anytime with 30 days notice.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>Are your providers insured?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Yes. GLEAM carries commercial general liability insurance ($2M per occurrence). All providers are independently insured and must carry a minimum $1M liability policy.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>What if I'm not happy with the service?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            We'll send someone back to make it right at no charge. Every job is photo-documented, so we can review exactly what happened and ensure our quality standard is met.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>How do before/after photos work?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Your provider takes 5 photos before starting (front, rear, both sides, interior) and 5 matching photos after. These are uploaded to your account in real time and sent to you via SMS when the job is complete.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>Can I book for multiple vehicles?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Yes. You can add as many vehicles to your account as you like. Subscribers get 20% off a second vehicle's plan.
+                        </div>
+                    </details>
+
+                    <details class="group bg-white border border-zinc-200 rounded-xl overflow-hidden [&_summary::-webkit-details-marker]:hidden">
+                        <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-zinc-900">
+                            <span>How do I become a GLEAM provider?</span>
+                            <span class="transition group-open:rotate-180">
+                                <iconify-icon icon="solar:alt-arrow-down-linear" class="text-zinc-500 text-lg"></iconify-icon>
+                            </span>
+                        </summary>
+                        <div class="text-zinc-500 text-sm pb-5 px-5 leading-relaxed font-normal">
+                            Apply on our website. We review your experience, tools, insurance, and availability. Approved partners complete a training session and 3 supervised jobs before going independent.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 19 — Final CTA -->
+        <section class="py-32 bg-zinc-950 text-white border-t border-zinc-900 relative overflow-hidden">
+             <!-- Abstract dark elements -->
+            <div class="absolute inset-0 bg-grid-pattern-dark opacity-20"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-white/5 rounded-full blur-3xl z-0 pointer-events-none"></div>
+            
+            <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center relative z-10">
+                <h2 class="text-5xl md:text-6xl font-semibold tracking-tighter text-white mb-6">Your car is waiting.</h2>
+                <p class="text-lg text-zinc-400 font-normal leading-relaxed mb-10 max-w-2xl mx-auto">
+                    Book your first GLEAM today and see the difference — in photos, on your schedule, at your door.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#" class="inline-flex w-full sm:w-auto items-center justify-center gap-2 bg-white text-zinc-900 px-8 py-4 rounded-full font-semibold text-base hover:bg-zinc-100 transition-all shadow-xl">
+                        Book Your First Detail <iconify-icon icon="solar:arrow-right-linear" style="stroke-width: 1.5;"></iconify-icon>
+                    </a>
+                    <a href="#plans" class="inline-flex w-full sm:w-auto items-center justify-center gap-2 bg-transparent text-white border border-zinc-700 px-8 py-4 rounded-full font-medium text-base hover:bg-zinc-800 transition-all">
+                        Explore Plans
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Section 20 — Footer -->
+    <footer class="bg-white pt-20 pb-10 border-t border-zinc-200">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <!-- Col 1 -->
+                <div class="md:col-span-1">
+                    <a href="#" class="text-xl font-semibold tracking-tighter text-zinc-900 mb-4 block">
+                        GLEAM
+                    </a>
+                    <p class="text-sm text-zinc-500 font-medium">
+                        Professional car care, at your doorstep.
+                    </p>
+                </div>
+                
+                <!-- Col 2 -->
+                <div>
+                    <h4 class="font-semibold text-zinc-900 mb-4 text-sm tracking-tight">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Express Shine</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Interior Refresh</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Full Detail</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Deep Restoration</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Protection Package</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Add-Ons</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3 -->
+                <div>
+                    <h4 class="font-semibold text-zinc-900 mb-4 text-sm tracking-tight">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">How It Works</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Plans & Pricing</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Service Areas</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">For Partners</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">FAQ</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">About</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4 -->
+                <div>
+                    <h4 class="font-semibold text-zinc-900 mb-4 text-sm tracking-tight">Contact</h4>
+                    <ul class="space-y-3">
+                        <li><a href="mailto:hello@gleam.ca" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">hello@gleam.ca</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Instagram</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">TikTok</a></li>
+                        <li><a href="#" class="text-sm text-zinc-500 hover:text-zinc-900 transition-colors font-medium">Facebook</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="pt-8 border-t border-zinc-100 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-xs text-zinc-400 font-medium">&copy; 2026 GLEAM Auto Care Inc. · Toronto, Canada</p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-xs text-zinc-400 hover:text-zinc-900 font-medium transition-colors">Terms of Service</a>
+                    <a href="#" class="text-xs text-zinc-400 hover:text-zinc-900 font-medium transition-colors">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
